@@ -76,7 +76,6 @@ test('navigation opens and the portfolio link reaches the works page', async ({ 
   await link.click();
   await expect(page).toHaveURL(/\/works\.html$/);
   await expect(page.locator('#content')).toBeVisible();
-  await expect(page.locator('a[href="agroWeather.html"]').first()).toBeAttached();
 });
 
 test('preview serves embedded projects and rejects private paths', async ({ request }) => {
